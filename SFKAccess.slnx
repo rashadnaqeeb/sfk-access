@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="host/SFKAccess.csproj" />
+  <Project Path="module/SFKAccess.Module.csproj" />
+  <Project Path="tests/SFKAccess.Tests.csproj" />
+</Solution>

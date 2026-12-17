@@ -1,0 +1,12 @@
+# Decompiled game code: the game's copyright, never committed
+game-source/
+
+# Build output
+bin/
+obj/
+build/
+
+# Local machine settings
+Directory.Build.props
+.DS_Store
+__pycache__/

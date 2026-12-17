@@ -1,0 +1,6 @@
+{
+	"plurals.times": {
+		"one": "{count} fois {name}",
+		"other": "{count} fois {name}"
+	}
+}

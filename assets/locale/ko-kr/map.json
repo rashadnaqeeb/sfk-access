@@ -1,0 +1,32 @@
+{
+	"map.name": "지도",
+	"map.settings": "지도",
+	"map.settings.longDirections": "방향을 길게 읽기",
+	"map.bind.cursor.move": "커서 이동",
+	"map.bind.cursor.skip": "내용이 다른 다음 타일로 건너뛰기",
+	"map.bind.cursor.coordinates": "현재 위치 읽기",
+	"map.cursor.edge": "지도 끝",
+	"map.cursor.coordinates": "{x}, {y}",
+	"map.cursor.skip.none": "지도 끝까지 변화 없음",
+	"map.cursor.skip.tiles": {
+		"other": "{count}칸, {tile}"
+	},
+	"map.dir.n": "북",
+	"map.dir.ne": "북동",
+	"map.dir.e": "동",
+	"map.dir.se": "남동",
+	"map.dir.s": "남",
+	"map.dir.sw": "남서",
+	"map.dir.w": "서",
+	"map.dir.nw": "북서",
+	"map.dir.long.n": "북쪽",
+	"map.dir.long.ne": "북동쪽",
+	"map.dir.long.e": "동쪽",
+	"map.dir.long.se": "남동쪽",
+	"map.dir.long.s": "남쪽",
+	"map.dir.long.sw": "남서쪽",
+	"map.dir.long.w": "서쪽",
+	"map.dir.long.nw": "북서쪽",
+	"map.dir.step": "{direction} {count}",
+	"map.dir.step.long": "{direction} {count}칸"
+}

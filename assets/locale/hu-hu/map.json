@@ -1,0 +1,32 @@
+{
+	"map.name": "Térkép",
+	"map.settings": "Térkép",
+	"map.settings.longDirections": "Hosszú égtájnevek",
+	"map.bind.cursor.move": "Kurzor mozgatása",
+	"map.bind.cursor.skip": "Ugrás a következő eltérő mezőre",
+	"map.bind.cursor.coordinates": "Pozíció bemondása",
+	"map.cursor.edge": "térkép széle",
+	"map.cursor.coordinates": "{x}, {y}",
+	"map.cursor.skip.none": "a térkép széléig nincs változás",
+	"map.cursor.skip.tiles": {
+		"other": "{count} mező, {tile}"
+	},
+	"map.dir.n": "észak",
+	"map.dir.ne": "északkelet",
+	"map.dir.e": "kelet",
+	"map.dir.se": "délkelet",
+	"map.dir.s": "dél",
+	"map.dir.sw": "délnyugat",
+	"map.dir.w": "nyugat",
+	"map.dir.nw": "északnyugat",
+	"map.dir.long.n": "észak",
+	"map.dir.long.ne": "északkelet",
+	"map.dir.long.e": "kelet",
+	"map.dir.long.se": "délkelet",
+	"map.dir.long.s": "dél",
+	"map.dir.long.sw": "délnyugat",
+	"map.dir.long.w": "nyugat",
+	"map.dir.long.nw": "északnyugat",
+	"map.dir.step": "{count} {direction}",
+	"map.dir.step.long": "{count} {direction}"
+}

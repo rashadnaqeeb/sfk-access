@@ -1,0 +1,12 @@
+{
+	"_hud.resource": "A resource counter: its name and the amount shown.",
+	"hud.resource": "{name}: {amount}",
+	"_hud.resource.stored": "A resource counter that has a storage limit: how much there is, of how much can be stored.",
+	"hud.resource.stored": "{amount} of {max}",
+	"_hud.track.on": "Said on Enter on a resource counter in the HUD: its changes will now be announced as they happen.",
+	"hud.track.on": "Tracking {name}",
+	"_hud.track.off": "Said on Enter on a tracked resource counter: its changes will no longer be announced.",
+	"hud.track.off": "Stopped tracking {name}",
+	"_hud.tracked": "Said after a resource counter that the player tracks (its changes are announced).",
+	"hud.tracked": "tracked"
+}

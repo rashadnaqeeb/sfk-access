@@ -1,0 +1,32 @@
+{
+	"map.name": "マップ",
+	"map.settings": "マップ",
+	"map.settings.longDirections": "方角と距離を詳しく読む",
+	"map.bind.cursor.move": "カーソルを移動",
+	"map.bind.cursor.skip": "次の異なるタイルまでスキップ",
+	"map.bind.cursor.coordinates": "現在位置を読む",
+	"map.cursor.edge": "マップの端",
+	"map.cursor.coordinates": "{x}, {y}",
+	"map.cursor.skip.none": "マップの端まで変化なし",
+	"map.cursor.skip.tiles": {
+		"other": "{count}タイル、{tile}"
+	},
+	"map.dir.n": "北",
+	"map.dir.ne": "北東",
+	"map.dir.e": "東",
+	"map.dir.se": "南東",
+	"map.dir.s": "南",
+	"map.dir.sw": "南西",
+	"map.dir.w": "西",
+	"map.dir.nw": "北西",
+	"map.dir.long.n": "北",
+	"map.dir.long.ne": "北東",
+	"map.dir.long.e": "東",
+	"map.dir.long.se": "南東",
+	"map.dir.long.s": "南",
+	"map.dir.long.sw": "南西",
+	"map.dir.long.w": "西",
+	"map.dir.long.nw": "北西",
+	"map.dir.step": "{direction}へ{count}",
+	"map.dir.step.long": "{direction}へ{count}タイル"
+}

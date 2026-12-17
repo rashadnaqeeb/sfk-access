@@ -1,0 +1,33 @@
+{
+	"map.name": "Mapa",
+	"map.settings": "Mapa",
+	"map.settings.longDirections": "Direções por extenso",
+	"map.bind.cursor.move": "Mover cursor",
+	"map.bind.cursor.skip": "Saltar até o próximo bloco diferente",
+	"map.bind.cursor.coordinates": "Dizer a posição",
+	"map.cursor.edge": "borda do mapa",
+	"map.cursor.coordinates": "{x}, {y}",
+	"map.cursor.skip.none": "sem mudança até a borda do mapa",
+	"map.cursor.skip.tiles": {
+		"one": "{count} bloco, {tile}",
+		"other": "{count} blocos, {tile}"
+	},
+	"map.dir.n": "norte",
+	"map.dir.ne": "nordeste",
+	"map.dir.e": "leste",
+	"map.dir.se": "sudeste",
+	"map.dir.s": "sul",
+	"map.dir.sw": "sudoeste",
+	"map.dir.w": "oeste",
+	"map.dir.nw": "noroeste",
+	"map.dir.long.n": "norte",
+	"map.dir.long.ne": "nordeste",
+	"map.dir.long.e": "leste",
+	"map.dir.long.se": "sudeste",
+	"map.dir.long.s": "sul",
+	"map.dir.long.sw": "sudoeste",
+	"map.dir.long.w": "oeste",
+	"map.dir.long.nw": "noroeste",
+	"map.dir.step": "{count} {direction}",
+	"map.dir.step.long": "{count} {direction}"
+}

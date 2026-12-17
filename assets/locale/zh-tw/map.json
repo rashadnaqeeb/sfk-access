@@ -1,0 +1,32 @@
+{
+	"map.name": "地圖",
+	"map.settings": "地圖",
+	"map.settings.longDirections": "完整方位說法",
+	"map.bind.cursor.move": "移動游標",
+	"map.bind.cursor.skip": "跳到下一個不同的地塊",
+	"map.bind.cursor.coordinates": "報讀目前位置",
+	"map.cursor.edge": "地圖邊緣",
+	"map.cursor.coordinates": "{x}，{y}",
+	"map.cursor.skip.none": "到地圖邊緣都沒有變化",
+	"map.cursor.skip.tiles": {
+		"other": "{count}格，{tile}"
+	},
+	"map.dir.n": "北",
+	"map.dir.ne": "東北",
+	"map.dir.e": "東",
+	"map.dir.se": "東南",
+	"map.dir.s": "南",
+	"map.dir.sw": "西南",
+	"map.dir.w": "西",
+	"map.dir.nw": "西北",
+	"map.dir.long.n": "北方",
+	"map.dir.long.ne": "東北方",
+	"map.dir.long.e": "東方",
+	"map.dir.long.se": "東南方",
+	"map.dir.long.s": "南方",
+	"map.dir.long.sw": "西南方",
+	"map.dir.long.w": "西方",
+	"map.dir.long.nw": "西北方",
+	"map.dir.step": "{direction} {count}",
+	"map.dir.step.long": "{direction}{count}格"
+}

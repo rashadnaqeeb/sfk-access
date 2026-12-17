@@ -1,0 +1,32 @@
+{
+	"map.name": "Harita",
+	"map.settings": "Harita",
+	"map.settings.longDirections": "Uzun pusula yönleri",
+	"map.bind.cursor.move": "İmleci hareket ettir",
+	"map.bind.cursor.skip": "Sonraki farklı kareye atla",
+	"map.bind.cursor.coordinates": "Konumu söyle",
+	"map.cursor.edge": "harita kenarı",
+	"map.cursor.coordinates": "{x}, {y}",
+	"map.cursor.skip.none": "harita kenarına kadar değişim yok",
+	"map.cursor.skip.tiles": {
+		"other": "{count} kare, {tile}"
+	},
+	"map.dir.n": "kuzey",
+	"map.dir.ne": "kuzeydoğu",
+	"map.dir.e": "doğu",
+	"map.dir.se": "güneydoğu",
+	"map.dir.s": "güney",
+	"map.dir.sw": "güneybatı",
+	"map.dir.w": "batı",
+	"map.dir.nw": "kuzeybatı",
+	"map.dir.long.n": "kuzey",
+	"map.dir.long.ne": "kuzeydoğu",
+	"map.dir.long.e": "doğu",
+	"map.dir.long.se": "güneydoğu",
+	"map.dir.long.s": "güney",
+	"map.dir.long.sw": "güneybatı",
+	"map.dir.long.w": "batı",
+	"map.dir.long.nw": "kuzeybatı",
+	"map.dir.step": "{count} {direction}",
+	"map.dir.step.long": "{count} {direction}"
+}

@@ -1,0 +1,33 @@
+{
+	"map.name": "Karte",
+	"map.settings": "Karte",
+	"map.settings.longDirections": "Lange Himmelsrichtungen",
+	"map.bind.cursor.move": "Cursor bewegen",
+	"map.bind.cursor.skip": "Zum nächsten anderen Feld springen",
+	"map.bind.cursor.coordinates": "Position ansagen",
+	"map.cursor.edge": "Kartenrand",
+	"map.cursor.coordinates": "{x}, {y}",
+	"map.cursor.skip.none": "keine Änderung bis zum Kartenrand",
+	"map.cursor.skip.tiles": {
+		"one": "{count} Feld, {tile}",
+		"other": "{count} Felder, {tile}"
+	},
+	"map.dir.n": "Nord",
+	"map.dir.ne": "Nordost",
+	"map.dir.e": "Ost",
+	"map.dir.se": "Südost",
+	"map.dir.s": "Süd",
+	"map.dir.sw": "Südwest",
+	"map.dir.w": "West",
+	"map.dir.nw": "Nordwest",
+	"map.dir.long.n": "Norden",
+	"map.dir.long.ne": "Nordosten",
+	"map.dir.long.e": "Osten",
+	"map.dir.long.se": "Südosten",
+	"map.dir.long.s": "Süden",
+	"map.dir.long.sw": "Südwesten",
+	"map.dir.long.w": "Westen",
+	"map.dir.long.nw": "Nordwesten",
+	"map.dir.step": "{count} {direction}",
+	"map.dir.step.long": "{count} nach {direction}"
+}

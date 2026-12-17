@@ -1,0 +1,32 @@
+{
+	"map.name": "地图",
+	"map.settings": "地图",
+	"map.settings.longDirections": "完整方位",
+	"map.bind.cursor.move": "移动光标",
+	"map.bind.cursor.skip": "跳到下一个不同的地块",
+	"map.bind.cursor.coordinates": "播报位置",
+	"map.cursor.edge": "地图边缘",
+	"map.cursor.coordinates": "{x}，{y}",
+	"map.cursor.skip.none": "到地图边缘都无变化",
+	"map.cursor.skip.tiles": {
+		"other": "{count} 格，{tile}"
+	},
+	"map.dir.n": "北",
+	"map.dir.ne": "东北",
+	"map.dir.e": "东",
+	"map.dir.se": "东南",
+	"map.dir.s": "南",
+	"map.dir.sw": "西南",
+	"map.dir.w": "西",
+	"map.dir.nw": "西北",
+	"map.dir.long.n": "北",
+	"map.dir.long.ne": "东北",
+	"map.dir.long.e": "东",
+	"map.dir.long.se": "东南",
+	"map.dir.long.s": "南",
+	"map.dir.long.sw": "西南",
+	"map.dir.long.w": "西",
+	"map.dir.long.nw": "西北",
+	"map.dir.step": "{direction} {count}",
+	"map.dir.step.long": "向{direction} {count} 格"
+}
